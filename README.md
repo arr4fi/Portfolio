@@ -1,65 +1,49 @@
-Hi my name is Faris Arrafi and here is my data analytics portfolio. Please check it out!
+# Faris Arrafi — Data Analyst Portfolio
 
-# Understanding Business Problems
-- Understand how to dissect business problems
-- Define problem and asking structured questions
-- Ask questions to make data-driven decisions
+**Sales forecasting · Supply chain analytics · SQL · Power BI**
 
-Deck: [Attrition on Company XYZ](https://drive.google.com/file/d/1jvIslUrZdYYh7fd5noYUqhtzVmKoeh0x/view?usp=sharing)
+I turn messy sales and supply chain data into forecasts and dashboards that people can trust. My background is in mechanical engineering and an MBA from ITB, and I work as a data analyst focused on forecasting and data quality.
 
-# Statistic and Spreadsheet
-- Basic Statistic Concept
-- Data Cleaning (Outliers, Missing Values)
-- Hypothesis testing and statistical significance
-- Correlation analysis
-- Regression Analysis
+All projects here use **public datasets only**.
 
-Spreadsheet : [Kuala Lumpur Property](https://docs.google.com/spreadsheets/d/118st7W56CvJfhlreEI3KkNqLJMwqZteL97kdqkf0XJE/edit?usp=sharing)  
-Deck        : 
+[LinkedIn](https://linkedin.com/in/farisarrafi) · [Tableau Public](https://public.tableau.com/app/profile/faris.arrafi/vizzes)
 
-# SQL
-- Understand Databases & SQL for Analysis
-- Use Basic SQL function and write simple queries
-- Use Intermediate SQL function (Aggregation, Manipulation, Formatting, Selecting, Filtering and Joins) and write the queries
-- Use Advanced SQL function (Subquery, CTE, Window) and write the queries
-- Organise and transform data
-- Clean large datasets by writing SQL queries
-- Do logical thinking to know which data to use and flow
-- Generate dataset ready for visualisation
+---
 
-BigQuery  : [Google BigQuery](https://console.cloud.google.com/bigquery?sq=128009202058:f0180204f46d4b41afb410cb86329ad1)  
-Deck      : [My Project for Learning SQL](https://drive.google.com/file/d/15oRPrablfHHgRikUVtbrDYwCspog0AjN/view?usp=sharing)
+## Featured projects
 
-# Python
-- Clean and prepare data and use it for various analysis in Python
-- Install and use common analytics libraries like Numpy, Scipy, Matplotlib, and Pandas
-- Do exploratory data analysis using python
-- Understand how cluster analysis worked and and implement the concept in a use case
-- Perform various regression analysis in python and implement the concept in a use case
-- Do correlation analysis in python and implement the concept in a use case
+### 1. Grocery sales forecasting with back-testing *(in progress)*
 
-Python project using Finance Dataset for Fintech Industry  
-I use Google Colab for taking notes the insight and EDA for this project  
-Google Colab  : [My Project for Python](https://colab.research.google.com/drive/13vHicTQmN3MUb6IZrkLThLRh50ti55IZ?usp=sharing)
+**Question:** How accurately can we forecast daily grocery demand, and which products need different methods?
 
-# Data Visualization
-- Understand the purpose of different business communication tools
-- Use Tableau and Google Data Studio for Exploratory Data Analysis & Dashboards
-- Create impactful visuals to illustrate key points
-- Implementing data visualisation to various business use cases
+**Approach:** product segmentation (fast, regular, intermittent movers), seasonality and holiday effects, comparison against simple baselines, and a back-test plus blind test on unseen months.
 
-## Dashboard created by me
-Google Data Studio:
-- [Airbnb dashboard](https://datastudio.google.com/reporting/c7c117c0-f1e6-4bd3-a985-07283cb2736b)
+**Measured by:** forecast accuracy (WAPE) and bias.
 
-Tableau:
-- [Tableau Public Profile](https://public.tableau.com/app/profile/faris.arrafi/vizzes)
-- [Airbnb dashboard](https://public.tableau.com/app/profile/faris.arrafi/viz/AirbnbAnalysisDashboard_16693803004180/Dashboard1)
-- [Covid-19 Vaccination Progress](https://public.tableau.com/app/profile/faris.arrafi/viz/COVID-19VaccinationProgress_16693804348330/DashboardCovid19VaccinationProgress)
-- [Spotify Dashboard](https://public.tableau.com/app/profile/faris.arrafi/viz/SpotifyAnalysisDashboard-MusicConsultant/Dashboard1)
+**Tools:** Python (pandas), SQL
 
-# Group Project
-When I enrolled in Full Stack Data Analytics Program at Revou, I act as Project Leader to lead my group implement skills that have been thought and preparing ourselves to be the real Data Analytics team.
+*Dataset: Favorita grocery sales (Kaggle)*
 
-Pitching Deck: [Spotify - Pitching Deck](https://drive.google.com/file/d/12rjF2yQ1uqA3mKkIt3Mpqq8_ts4go437/view?usp=sharing)  
-Google Colab: [Spotify - Data Analysis](https://colab.research.google.com/drive/1n8w1LaD2JG9bhZzH_uZGZF7XQrNesLjj?usp=sharing)
+---
+
+## Skills
+
+| Area | Tools and methods |
+|---|---|
+| Analytics | Sales forecasting, back-testing, WAPE and bias, data validation and reconciliation, root-cause analysis, segmentation |
+| Data | SQL (SQL Server, BigQuery), Python (pandas), Excel |
+| BI | Power BI (DAX, Power Query), Tableau, Looker, Metabase |
+| Other | Alteryx, Git and GitHub |
+
+---
+
+## Earlier projects (RevoU Full Stack Data Analytics, 2022)
+
+| Project | What it covers | Link |
+|---|---|---|
+| Spotify music trends (group project, project leader) | EDA, correlation, pitching deck | [Deck](https://drive.google.com/file/d/12rjF2yQ1uqA3mKkIt3Mpqq8_ts4go437/view?usp=sharing) |
+| Employee attrition, Company XYZ | Structuring a business problem | [Deck](https://drive.google.com/file/d/1jvIslUrZdYYh7fd5noYUqhtzVmKoeh0x/view?usp=sharing) |
+| Kuala Lumpur property | Statistics, cleaning, regression in spreadsheets | [Sheet](https://docs.google.com/spreadsheets/d/118st7W56CvJfhlreEI3KkNqLJMwqZteL97kdqkf0XJE/edit?usp=sharing) |
+| Learning SQL | Aggregations, joins, CTEs, window functions | [Deck](https://drive.google.com/file/d/15oRPrablfHHgRikUVtbrDYwCspog0AjN/view?usp=sharing) |
+| Fintech finance data | Python EDA, clustering, regression | [Colab](https://colab.research.google.com/drive/13vHicTQmN3MUb6IZrkLThLRh50ti55IZ?usp=sharing) |
+| Dashboards | Airbnb, COVID-19 vaccination, Spotify | [Tableau Public](https://public.tableau.com/app/profile/faris.arrafi/vizzes) |
